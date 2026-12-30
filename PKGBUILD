@@ -23,7 +23,7 @@ depends=(
     'freetype2'
     'glu'
     'libsm'
-    'gcc-libs'
+    'libstdc++'
     'libpcap'
     'desktop-file-utils'
     'jxrlib'
